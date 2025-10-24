@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Typing...</title>
+    <link rel="stylesheet" href="./css/main.css">
+</head>
+<body>
+  <div class="container">
+    <h2 class="title">Typing...</h2>
+    <form>
+      <input class="input" type="text" autofocus autocapitalize="off">
+    </form>
+    <div class="bottom">
+      <p class="score">Score: <span class="score-inner">0</span></p>
+      <p class="time">
+        Time: 
+        <span class="time-minute">00</span> :
+        <span class="time-secund">10</span>
+      </p>
+    </div>
+  </div>
+
+  <div class="overlay hidden">
+    <div class="overlay-content">
+      <h2>Time Over!</h2>
+      <p>Your final score: <span class="final-score">0</span></p>
+      <button class="button">Restart</button>
+    </div>
+  </div>
+
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
